@@ -1,0 +1,140 @@
+import {
+  BadgeCheck,
+  Banknote,
+  BarChart3,
+  Bot,
+  Building2,
+  CalendarDays,
+  FileSignature,
+  Gauge,
+  Handshake,
+  Headphones,
+  Landmark,
+  LockKeyhole,
+  Mic2,
+  RadioTower,
+  ShieldCheck,
+  Sparkles,
+  Split,
+  UsersRound,
+  WalletCards,
+} from "lucide-react";
+
+export const roles = [
+  {
+    id: "artist",
+    label: "Artist",
+    icon: Mic2,
+    headline: "Career OS",
+    score: 94,
+    accent: "#f3e5ab",
+    stats: ["12 active bookings", "84% sell-through", "$148K forecast"],
+    modules: [
+      "Profile builder",
+      "Booking calendar",
+      "Media kit generator",
+      "AI pricing recommendations",
+      "Career health score",
+      "Audience analytics",
+    ],
+  },
+  {
+    id: "organizer",
+    label: "Organizer",
+    icon: CalendarDays,
+    headline: "Event Command",
+    score: 91,
+    accent: "#d4af37",
+    stats: ["38 tasks live", "7 vendors synced", "96% success forecast"],
+    modules: [
+      "Run sheets",
+      "Crew management",
+      "Artist matching",
+      "Payment automation",
+      "Risk analysis",
+      "Live event monitoring",
+    ],
+  },
+  {
+    id: "venue",
+    label: "Venue",
+    icon: Building2,
+    headline: "Venue Control",
+    score: 88,
+    accent: "#f7e7ce",
+    stats: ["74% occupancy", "22 lighting assets", "$310K pipeline"],
+    modules: [
+      "Availability planning",
+      "Equipment tracking",
+      "Technical specs",
+      "Staff scheduling",
+      "Maintenance tracking",
+      "Revenue forecasting",
+    ],
+  },
+  {
+    id: "sponsor",
+    label: "Sponsor",
+    icon: Handshake,
+    headline: "Brand Growth",
+    score: 96,
+    accent: "#ffd979",
+    stats: ["14 campaigns", "3.8x ROI", "2.4M audience overlap"],
+    modules: [
+      "Artist discovery",
+      "Event discovery",
+      "ROI analytics",
+      "Audience overlap",
+      "AI brand matching",
+      "Campaign forecasting",
+    ],
+  },
+  {
+    id: "enterprise",
+    label: "Enterprise",
+    icon: Landmark,
+    headline: "Global Ops",
+    score: 92,
+    accent: "#aa7c11",
+    stats: ["9 regions", "SSO ready", "41 audit streams"],
+    modules: [
+      "Role hierarchy",
+      "Advanced permissions",
+      "API access",
+      "White-label systems",
+      "Compliance logs",
+      "Organization analytics",
+    ],
+  },
+];
+
+export const operatingLayers = [
+  { title: "Trust Score", value: "93.4", icon: ShieldCheck, detail: "Contracts, payments, reviews, responsiveness, and event completion combined into platform reputation." },
+  { title: "AI Matching", value: "12K", icon: Sparkles, detail: "Explainable recommendations for artists, venues, sponsors, audiences, pricing, and risk." },
+  { title: "Contracts", value: "487", icon: FileSignature, detail: "Generated agreements, version history, clause detection, PDF export, obligations, and audit trail." },
+  { title: "Payments", value: "$2.8M", icon: WalletCards, detail: "Deposits, splits, refunds, invoices, tax records, milestone payouts, and escrow-ready rails." },
+];
+
+export const commandMetrics = [
+  { label: "Live Events", value: "128", delta: "+18%", icon: RadioTower },
+  { label: "Revenue Pipeline", value: "$9.6M", delta: "+31%", icon: Banknote },
+  { label: "Trust Network", value: "42K", delta: "+11%", icon: BadgeCheck },
+  { label: "AI Forecasts", value: "6,842", delta: "+44%", icon: Bot },
+];
+
+export const liveTimeline = [
+  { time: "18:00", title: "Venue handoff", meta: "Phoenix Arena", status: "Synced" },
+  { time: "18:35", title: "Artist arrival", meta: "NOVA mainstage", status: "On track" },
+  { time: "19:10", title: "Sponsor activation", meta: "Atrium lounge", status: "Review" },
+  { time: "20:00", title: "Doors open", meta: "18K forecast", status: "Ready" },
+  { time: "21:30", title: "Headline set", meta: "Lighting preset B7", status: "Locked" },
+];
+
+export const intelligenceFeeds = [
+  { label: "Genre growth", value: "Afro-house +27%", icon: BarChart3 },
+  { label: "City demand", value: "Dubai premium venues", icon: Gauge },
+  { label: "Audience trend", value: "Luxury festival crossover", icon: Headphones },
+  { label: "Revenue split", value: "Band members balanced", icon: Split },
+  { label: "Permissions", value: "Enterprise role map clean", icon: LockKeyhole },
+  { label: "Collaboration", value: "18 live cursors online", icon: UsersRound },
+];

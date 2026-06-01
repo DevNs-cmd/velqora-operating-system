@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+.vercel/
+.npm-cache/
+.sixth/
+*.local
+*.log
+Velqora logo.png
